@@ -1,0 +1,15 @@
+# core - the system runs on these four
+pymupdf>=1.24            # PDF parsing with page numbers and bookmarks
+numpy>=1.26              # vector maths; the "vector database" is one .npy file
+sentence-transformers>=3.0   # embeddings (BAAI/bge-small-en-v1.5) + optional reranker
+streamlit>=1.35          # demo UI
+
+# generation - optional; without a key the pipeline runs in extractive mode
+anthropic>=0.34
+
+# Optional: the Chroma backend for src/vector_store.py.
+# VECTOR_STORE = "numpy" needs none of this.
+chromadb>=0.5
+
+# Optional: reads .env. config.py has a fallback parser if it is absent.
+python-dotenv>=1.0

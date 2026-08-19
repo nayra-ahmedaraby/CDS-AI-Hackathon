@@ -1,0 +1,15 @@
+# Restricted source handling: NICE NG28 is approved for LOCAL indexing only.
+# No redistribution of the PDF, the index, or extracted text. Committing any of
+# these would republish NICE content - keep them out of the repository.
+data/raw/
+data/index/
+eval/report.json
+
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Chroma persistent collection - rebuildable, and holds NICE text
+data/index/chroma/
+chroma_db/

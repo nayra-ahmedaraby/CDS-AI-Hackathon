@@ -1,0 +1,102 @@
+{
+  "_comment": "Corpus registry. Every field here is copied into the metadata of every chunk from that document. Fill pages, sha256 and downloaded after downloading. Do not change an id once indexing has started.",
+  "D1": {
+    "id": "D1",
+    "status": "approved",
+    "title": "Diagnosis and management of type 2 diabetes (HEARTS-D)",
+    "publisher": "World Health Organization",
+    "year": 2020,
+    "reference_number": "WHO/UCN/NCD/20.1",
+    "version_date": "2020-04-22",
+    "licence": "CC BY-NC-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo",
+    "redistributable": true,
+    "source_url": "https://www.who.int/publications/i/item/who-ucn-ncd-20.1",
+    "pdf_url": "https://iris.who.int/bitstream/handle/10665/331710/WHO-UCN-NCD-20.1-eng.pdf",
+    "local_path": "data/raw/D1_WHO_HEARTS-D_2020.pdf",
+    "populations": [
+      "adult",
+      "non-pregnant",
+      "type2"
+    ],
+    "covers": [
+      "diagnostic criteria and classification",
+      "intermediate hyperglycaemia (IFG / IGT)",
+      "glycaemic targets and monitoring",
+      "management algorithm",
+      "primary-care delivery"
+    ],
+    "attribution_string": "Diagnosis and management of type 2 diabetes (HEARTS-D). Geneva: World Health Organization; 2020 (WHO/UCN/NCD/20.1). Licence: CC BY-NC-SA 3.0 IGO.",
+    "pages": null,
+    "sha256": null,
+    "downloaded": null,
+    "section_style": "headings"
+  },
+  "D2": {
+    "id": "D2",
+    "status": "approved",
+    "title": "Guidelines on second- and third-line medicines and type of insulin for the control of blood glucose levels in non-pregnant adults with diabetes mellitus",
+    "publisher": "World Health Organization",
+    "year": 2018,
+    "reference_number": "ISBN 978-92-4-155028-4",
+    "version_date": "2018-04-30",
+    "licence": "CC BY-NC-SA 3.0 IGO",
+    "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo",
+    "redistributable": true,
+    "source_url": "https://apps.who.int/iris/handle/10665/272433",
+    "pdf_url": "https://iris.who.int/server/api/core/bitstreams/cd101583-bccf-400c-8a6f-2cec15a20214/content",
+    "local_path": "data/raw/D2_WHO_2018_medicines.pdf",
+    "populations": [
+      "adult",
+      "non-pregnant",
+      "type1",
+      "type2"
+    ],
+    "_populations_note": "This document carries type 1 insulin-type recommendations alongside type 2 content. Tag each chunk individually; do not inherit the document-level list.",
+    "covers": [
+      "second-line medicines after metformin",
+      "third-line medicines",
+      "choice of insulin type (human vs analogue)",
+      "GRADE strength and certainty per recommendation"
+    ],
+    "attribution_string": "Guidelines on second- and third-line medicines and type of insulin for the control of blood glucose levels in non-pregnant adults with diabetes mellitus. Geneva: World Health Organization; 2018. Licence: CC BY-NC-SA 3.0 IGO.",
+    "pages": null,
+    "sha256": null,
+    "downloaded": null,
+    "section_style": "numbered_recommendations"
+  },
+  "D3": {
+    "id": "D3",
+    "status": "approved",
+    "_permission_note": "AI use is covered by written permission obtained by the Ministry from NICE. Record the permission reference and date here before submission - the licence string below says permission is required, so an artefact shipped without the reference reads as a breach of the team's own stated policy. Permission for AI use is not the same as permission to redistribute: keep data/raw/ and data/index/ out of any public repository regardless.",
+    "_permission_reference": null,
+    "_status_note": "Mentor-approved for local indexing. Handling is still restricted: redistributable=false means the PDF, the index and extracted text stay local (see .gitignore), excerpts shown are short and attributed, and the NICE copyright notice renders wherever a D3 chunk is displayed.",
+    "title": "Type 2 diabetes in adults: management",
+    "publisher": "National Institute for Health and Care Excellence",
+    "year": 2015,
+    "reference_number": "NG28",
+    "version_date": "2026-02-18",
+    "licence": "(c) NICE - NICE UK Open Content Licence, UK-scoped; separate written permission required for AI use",
+    "licence_url": "https://www.nice.org.uk/re-using-our-content",
+    "redistributable": false,
+    "handling": "local read-only: no redistribution of the PDF, the index, or extracted text; short attributed excerpts only; copyright notice rendered in the evidence panel",
+    "source_url": "https://www.nice.org.uk/guidance/ng28",
+    "pdf_url": "https://www.nice.org.uk/guidance/ng28/resources/type-2-diabetes-in-adults-management-pdf-1837338615493",
+    "local_path": "data/raw/D3_NICE_NG28_2026-02-18.pdf",
+    "populations": [
+      "adult",
+      "non-pregnant",
+      "type2"
+    ],
+    "covers": [
+      "contrast source only: first-line and further treatment choices",
+      "HbA1c targets",
+      "recommendation-level numbering (1.x.x) for exact section ground truth"
+    ],
+    "attribution_string": "Type 2 diabetes in adults: management. NICE guideline NG28. London: NICE; last updated 18 February 2026. (c) NICE. All rights reserved. Subject to Notice of rights.",
+    "pages": null,
+    "sha256": null,
+    "downloaded": null,
+    "section_style": "numbered_recommendations"
+  }
+}

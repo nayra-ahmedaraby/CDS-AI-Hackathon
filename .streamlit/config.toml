@@ -1,0 +1,25 @@
+# The file watcher walks every installed module. transformers lazily imports
+# torchvision submodules it does not need, each raising ModuleNotFoundError, and
+# Streamlit prints the whole traceback. Nothing is broken - but a judge watching
+# the terminal sees a wall of red during the demo. Watching is off; restart to
+# pick up code changes.
+[server]
+fileWatcherType = "none"
+
+[client]
+showErrorDetails = true
+# Hide Streamlit's own Deploy button and hamburger. They are not part of this
+# system, and a judge who clicks one lands in Streamlit Cloud mid-demo.
+toolbarMode = "minimal"
+
+# Streamlit paints its own chrome from this block, and ui/theme.py paints
+# everything else. They must agree, so this stays light and the in-app toggle
+# repaints the surfaces the stylesheet owns - the page, the cards, the rail.
+# Setting dark here instead would leave Streamlit's light widgets on a dark page
+# in one direction and the reverse in the other.
+[theme]
+base = "light"
+primaryColor = "#0B6B60"
+backgroundColor = "#EDF1F3"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0B1B24"
